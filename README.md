@@ -5,6 +5,22 @@ Olympic-Historica is an interactive data analytics dashboard built using Python 
 
 The project transforms historical Olympic datasets into interactive visualizations and analytical insights.
 
+
+## 📸 Dashboard Preview
+
+### Medal Tally
+![Olympic Medal Tally](screenshots/01-medal-tally.png)
+
+### Overall Olympic Analysis
+![Overall Analysis](screenshots/02-overall-analysis.png)
+
+### Country-Wise Analysis
+![Country Analysis](screenshots/03-country-analysis.png)
+
+### Athlete-Wise Analysis
+![Athlete Analysis](screenshots/04-athlete-analysis.png)
+
+
 ## 🚀 Features
 
 ### 1. Medal Tally
