@@ -139,14 +139,26 @@ if user_menu == 'Country-Wise Analysis':
     st.title(selected_country + ' excels in the following sports')
 
     pt = helper.country_event_heatmap(df, selected_country)
-    fig , ax = plt.subplots(figsize=(20,20))
-    ax = sns.heatmap(pt,annot=True)
-    st.pyplot(fig)
+
+    if pt.empty:
+        st.info(
+            f"No Olympic medal records found for {selected_country}. "
+            "Therefore, a medal-based sports heatmap is not available."
+        )
+    else:
+        fig, ax = plt.subplots(figsize=(20, 20))
+        sns.heatmap(pt, annot=True, ax=ax, cmap="YlOrRd")
+        st.pyplot(fig)
+        plt.close(fig)
 
     st.title('Most successful Athletes of ' + selected_country)
-    top_10_df = helper.most_successful_countrywise(df, selected_country )
-    st.table(top_10_df)
 
+    top_10_df = helper.most_successful_countrywise(df, selected_country)
+
+    if top_10_df.empty:
+        st.info(f"No medal-winning athletes found for {selected_country}.")
+    else:
+        st.table(top_10_df)
 
 # --- Athlete-Wise Analysis Section ---
 if user_menu == 'Athlete-wise Analysis':
