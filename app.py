@@ -23,7 +23,7 @@ df = preprocessor.preprocess(df, region_df)
 
 # --- Streamlit Sidebar ---
 st.sidebar.title('Olympics Analysis')
-st.sidebar.image("https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Olympic_rings_with_transparent_rims.svg/1200px-Olympic_rings_with_transparent_rims.svg.png?20131227152443")
+st.sidebar.markdown("🏅 **Olympic Games**")
 user_menu = st.sidebar.radio(
     'Select an Option',
     ('Medal Tally', 'Overall Analysis', 'Country-Wise Analysis', 'Athlete-wise Analysis')
@@ -125,8 +125,9 @@ if user_menu == 'Overall Analysis':
 if user_menu == 'Country-Wise Analysis':
 
     st.sidebar.title('Country Wise Analysis')
-    country_list = df['region'].dropna().unique().tolist()
-    country_list.sort()
+    country_list = sorted(
+        df['region'].dropna().astype(str).unique().tolist()
+    )
 
     selected_country = st.sidebar.selectbox('Select Country', country_list)
     country_df = helper.yearwise_medal_tally(df, selected_country)

@@ -23,15 +23,14 @@ def medal_tally_unused(df):
 
 
 def country_year_list(df):
-    """
-    Generates unique sorted lists of years and countries (regions) for selection.
-    Includes 'Overall' option.
-    """
+
     years = df['Year'].unique().tolist()
     years.sort()
     years.insert(0, 'Overall')
 
-    country = sorted(df['region'].unique().tolist())  # 'Unknown' region will also be included
+    country = sorted(
+        df['region'].dropna().astype(str).unique().tolist()
+    )
     country.insert(0, 'Overall')
 
     return years, country

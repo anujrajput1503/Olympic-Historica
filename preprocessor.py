@@ -29,6 +29,6 @@ def preprocess(df, region_df):
     # Ensure 'region' column has no NaNs after merge for consistent analysis
     # For athletes with no matching region, 'region' might be NaN.
     # It's good practice to handle these, e.g., by filling with 'Unknown'
-    df['region'].fillna('Unknown', inplace=True)
+    df['region'] = df['region'].fillna('Unknown').astype(str)
 
     return df
