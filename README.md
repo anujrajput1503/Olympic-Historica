@@ -1,12 +1,14 @@
-# 🏅 Olympic-Historica
+# Olympic-Historica
+
 ### Exploring Olympic History Through Data Analytics
 
-Olympic-Historica is an interactive data analytics dashboard built using Python and Streamlit. It explores historical Olympic Games data to uncover insights about medal tallies, participating nations, sporting events, and athlete performances.
+Olympic-Historica is an interactive dashboard built with Python and Streamlit to explore historical Summer Olympic Games data. It brings athlete and event records together to help users explore medal standings, participation trends, country performance, and athlete statistics.
 
-The project transforms historical Olympic datasets into interactive visualizations and analytical insights.
+**Live Demo:** [Open Olympic-Historica](https://olympic-historica-gfhbpbr8ln8ngrvopedyth.streamlit.app/)
 
+**Source Code:** [GitHub Repository](https://github.com/anujrajput1503/Olympic-Historica)
 
-## 📸 Dashboard Preview
+## Dashboard Preview
 
 ### Medal Tally
 ![Olympic Medal Tally](screenshots/01-medal-tally.png)
@@ -20,47 +22,43 @@ The project transforms historical Olympic datasets into interactive visualizatio
 ### Athlete-Wise Analysis
 ![Athlete Analysis](screenshots/04-athlete-analysis.png)
 
-
-## 🚀 Features
+## Features
 
 ### 1. Medal Tally
 - View overall Olympic medal standings.
 - Filter medal statistics by country and Olympic year.
-- Compare Gold, Silver, Bronze and total medals.
+- Compare Gold, Silver, Bronze, and total medals.
 
 ### 2. Overall Olympic Analysis
-- Total Olympic editions, host cities and sports.
-- Number of events, participating nations and athletes.
-- Growth of participating nations over time.
-- Trends in Olympic events and athlete participation.
-- Heatmap of sporting events across Olympic editions.
-- Most successful athletes.
+- View the number of Olympic editions, host cities, sports, events, nations, and athletes.
+- Explore participation trends for nations and athletes over time.
+- Track the number of events across Olympic editions using a heatmap.
+- View the most successful athletes.
 
 ### 3. Country-Wise Analysis
-- Explore a country's historical medal performance.
-- Track medal counts across Olympic editions.
-- Analyze country-wise sporting strengths.
-- Identify the most successful athletes representing a country.
+- Explore a country's medal tally across Olympic editions.
+- View country-wise strengths across different sports.
+- Find the most successful athletes representing a country.
+- Handle countries with no medal records without breaking the dashboard.
 
 ### 4. Athlete-Wise Analysis
-- Analyze athlete age distributions.
-- Compare age distributions across medal categories.
-- Explore athlete performance across different sports.
-- Analyze height versus weight patterns.
-- Compare male and female participation over time.
+- Explore age distributions for athletes and medal winners.
+- Compare gold medalist age distributions across selected sports.
+- Analyze height and weight by sport, medal, and sex.
+- Compare male and female participation over the years.
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 | Technology | Purpose |
 |---|---|
 | Python | Core programming |
-| Streamlit | Interactive dashboard |
-| Pandas | Data manipulation |
-| Plotly | Interactive visualizations |
+| Streamlit | Interactive web dashboard |
+| Pandas | Data cleaning and manipulation |
+| Plotly | Interactive charts |
 | Matplotlib | Data visualization |
 | Seaborn | Statistical visualization |
 
-## 📂 Project Structure
+## Project Structure
 
 ```text
 Olympic-Historica/
@@ -79,7 +77,7 @@ Olympic-Historica/
 └── README.md
 ```
 
-## ⚙️ Installation & Setup
+## Installation and Setup
 
 ### 1. Clone the repository
 
@@ -93,33 +91,29 @@ git clone https://github.com/anujrajput1503/Olympic-Historica.git
 cd Olympic-Historica
 ```
 
-### 3. Create a virtual environment
-
-```bash
-python -m venv .venv
-```
-
-### 4. Activate the virtual environment
+### 3. Create and activate a virtual environment
 
 **Windows:**
 
 ```powershell
+python -m venv .venv
 .venv\Scripts\activate
 ```
 
 **Linux / macOS:**
 
 ```bash
+python -m venv .venv
 source .venv/bin/activate
 ```
 
-### 5. Install dependencies
+### 4. Install dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### 6. Run the application
+### 5. Run the application
 
 ```bash
 streamlit run app.py
@@ -127,33 +121,32 @@ streamlit run app.py
 
 The dashboard will open in your browser.
 
-## 📊 Dataset
+## Dataset
 
 The project uses two CSV files:
 
 - `athlete_events.csv` – Olympic athlete participation and event records.
 - `noc_regions.csv` – National Olympic Committee codes and corresponding regions.
 
-The preprocessing module filters Summer Olympic records, merges region information, handles missing medal values and prepares the dataset for analysis.
+The preprocessing module filters the data to Summer Olympics, joins the region information, removes duplicate records, and prepares medal columns for analysis.
 
-## 🧠 Key Learning Outcomes
+## What I Practiced
 
 - Data cleaning and preprocessing using Pandas.
-- Exploratory Data Analysis (EDA).
-- Working with historical datasets.
-- Interactive dashboard development using Streamlit.
-- Data visualization using Plotly, Matplotlib and Seaborn.
-- Modular Python programming.
+- Exploratory Data Analysis (EDA) on historical data.
+- Building interactive dashboards with Streamlit.
+- Creating visualizations with Plotly, Matplotlib, and Seaborn.
+- Organizing application logic into separate Python modules.
+- Deploying a Streamlit application.
 
-## 🔮 Future Improvements
+## Future Improvements
 
 - Add Winter Olympic Games analysis.
-- Improve dashboard UI and user experience.
-- Add advanced statistical insights.
-- Introduce additional interactive filters.
-- Deploy the application publicly.
+- Add more filters and comparisons.
+- Explore additional statistical insights and athlete records.
+- Further improve dashboard usability and visual design.
 
-## 👨‍💻 Author
+## Author
 
 **Anuj Rajput**
 
@@ -161,6 +154,4 @@ GitHub: [@anujrajput1503](https://github.com/anujrajput1503)
 
 ---
 
-⭐ If you find this project interesting, consider giving it a star!
-
-**Olympic-Historica — Exploring the history of the Olympic Games through data.**
+**Olympic-Historica — Exploring Olympic history through data.**
